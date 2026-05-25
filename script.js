@@ -46,7 +46,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const country = document.getElementById("country").value;
         const app = document.getElementById("app").value;
         
-        const adminWA = "6281234567890"; 
+        const adminWA = "6285129698407"; 
         const textTemplate = `Halo Admin Nexora Cloud ID,%0A%0ASaya ingin melakukan pemesanan produk:%0A%0A📦 *Detail Order:*%0A- Negara: *${country}*%0A- Aplikasi OTP: *${app}*%0A%0AMohon infokan detail pembayaran dan langkah selanjutnya ya, terima kasih!`;
 
         const finalUrl = `https://wa.me/${adminWA}?text=${textTemplate}`;
